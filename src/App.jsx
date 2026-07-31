@@ -6,6 +6,7 @@ import Footer from './components/Footer/Footer';
 import AppRoutes from './routes/AppRoutes';
 import Toast from './components/UI/Toast';
 import Preloader from './components/UI/Preloader';
+import BottomNav from './components/BottomNav/BottomNav';
 import './App.css';
 
 function App() {
@@ -29,6 +30,7 @@ function App() {
             <AppRoutes />
           </main>
           <Toast />
+          <BottomNav />
           <Footer />
         </div>
       </BrowserRouter>

@@ -52,6 +52,9 @@
   .hide-tablet {
     display: none !important;
   }
+  body, .app-container {
+    padding-bottom: 56px !important;
+  }
 }
 
 /* Hide mobile menu toggle/hamburger on desktop screens */
