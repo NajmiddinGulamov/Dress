@@ -51,6 +51,12 @@
   }
 }
 
+@media (min-width: 769px) {
+  .hide-desktop {
+    display: none !important;
+  }
+}
+
 /* Mobile (480px) */
 @media (max-width: 480px) {
   .container {

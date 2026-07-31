@@ -254,7 +254,6 @@ const Header = () => {
       {/* Mobile Drawer Navigation */}
       {mobileMenuOpen && (
         <div className="mobile-menu-wrapper">
-          <div className="mobile-menu-backdrop" onClick={() => setMobileMenuOpen(false)}></div>
           <div className="mobile-menu-content animate-slide-right">
             <div className="mobile-menu-header">
               <span className="brand-logo">VALENTINA</span>
@@ -294,6 +293,7 @@ const Header = () => {
               </div>
             )}
           </div>
+          <div className="mobile-menu-backdrop" onClick={() => setMobileMenuOpen(false)}></div>
         </div>
       )}
     </>
