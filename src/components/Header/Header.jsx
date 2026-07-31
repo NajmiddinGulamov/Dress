@@ -257,9 +257,18 @@ const Header = () => {
           <div className="mobile-menu-content animate-slide-right">
             <div className="mobile-menu-header">
               <span className="brand-logo">VALENTINA</span>
-              <button className="btn-icon" onClick={() => setMobileMenuOpen(false)}>
-                <X size={20} />
-              </button>
+              <div style={{ display: 'flex', gap: '8px' }}>
+                <button 
+                  className="btn-icon theme-toggle-mobile" 
+                  onClick={toggleTheme} 
+                  aria-label="Toggle visual theme"
+                >
+                  {theme === 'light' ? <Moon size={18} /> : <Sun size={18} />}
+                </button>
+                <button className="btn-icon" onClick={() => setMobileMenuOpen(false)}>
+                  <X size={20} />
+                </button>
+              </div>
             </div>
             <nav className="mobile-menu-links">
               <Link to="/" onClick={() => setMobileMenuOpen(false)}>Home</Link>

@@ -41,3 +41,15 @@
   color: var(--primary);
   background-color: rgba(233, 30, 99, 0.15);
 }
+
+/* Small Laptop/Desktop scaling to prevent sub-navbar wrapping */
+@media (max-width: 1200px) {
+  .categories-menu {
+    gap: var(--spacing-sm) !important; /* Reduce spacing from 24px to 8px */
+  }
+  .nav-item {
+    padding: 6px 8px !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 0.5px !important;
+  }
+}

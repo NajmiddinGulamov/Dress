@@ -401,6 +401,7 @@
   flex-direction: column;
   box-shadow: var(--shadow-lg);
   padding: 24px;
+  overflow-y: auto; /* Enable scroll on mobile devices and landscape orientation */
 }
 
 .mobile-menu-header {
@@ -467,12 +468,23 @@
 /* Tablet & Mobile Overrides */
 @media (max-width: 1024px) {
   .brand-logo {
-    font-size: 1.5rem;
+    font-size: 1.4rem;
+  }
+  
+  /* Hide secondary header actions to prevent header clutter/overflow */
+  .theme-toggle,
+  .user-profile-menu,
+  .wishlist-link {
+    display: none !important;
   }
 }
 
 @media (max-width: 768px) {
   .main-header {
-    padding: 12px 0;
+    padding: 10px 0;
+  }
+  .brand-logo {
+    font-size: 1.25rem;
+    letter-spacing: 2px;
   }
 }
