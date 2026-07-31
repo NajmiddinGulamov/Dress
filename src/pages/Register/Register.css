@@ -1,0 +1,7 @@
+/* Register page specific overrides */
+.register-page {
+  padding: var(--spacing-xxl) 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

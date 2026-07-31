@@ -1,0 +1,21 @@
+.skeleton-pulsate {
+  background-color: var(--border-color);
+  animation: skeletonPulse 1.5s ease-in-out infinite;
+  display: inline-block;
+}
+
+[data-theme="dark"] .skeleton-pulsate {
+  background-color: var(--border-color-light);
+}
+
+@keyframes skeletonPulse {
+  0% {
+    opacity: 0.6;
+  }
+  50% {
+    opacity: 0.3;
+  }
+  100% {
+    opacity: 0.6;
+  }
+}

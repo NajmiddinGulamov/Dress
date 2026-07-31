@@ -1,0 +1,5 @@
+/* Sale Page Stylesheet */
+.sale-page {
+  padding-top: var(--spacing-xl);
+  padding-bottom: var(--spacing-xxl);
+}

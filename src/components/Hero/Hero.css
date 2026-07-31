@@ -1,0 +1,144 @@
+/* Hero Section styling */
+.hero-section {
+  position: relative;
+  height: calc(90vh - 120px);
+  min-height: 550px;
+  max-height: 750px;
+  width: 100%;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background-color: #ECECEC;
+}
+
+.hero-bg-wrap {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.hero-bg-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 0;
+}
+
+.hero-video-bg {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 177.77777778vh; /* 16:9 Aspect Ratio */
+  height: 56.25vw; /* 16:9 Aspect Ratio */
+  min-width: 100%;
+  min-height: 100%;
+  transform: translate(-50%, -50%) scale(1.15); /* Scale up to push watermarks/controls out of frame */
+  pointer-events: none;
+  z-index: 1;
+}
+
+.video-click-shield {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 2;
+  background-color: transparent;
+  pointer-events: auto; /* Catch all clicks to prevent pausing */
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(0, 0, 0, 0.7) 0%, rgba(0, 0, 0, 0.3) 50%, rgba(0, 0, 0, 0) 100%);
+  z-index: 2;
+}
+
+.hero-content-container {
+  position: relative;
+  z-index: 3;
+  width: 100%;
+}
+
+.hero-text-content {
+  max-width: 580px;
+  text-align: left;
+  color: var(--color-white);
+}
+
+.hero-subtitle {
+  font-family: var(--font-primary);
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 4px;
+  color: var(--accent);
+  margin-bottom: var(--spacing-sm);
+  display: block;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.15;
+  margin-bottom: var(--spacing-md);
+  color: var(--color-white);
+  animation: slideUp 0.8s cubic-bezier(0.25, 0.46, 0.45, 0.94) forwards;
+}
+
+.hero-description {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #DDDDDD;
+  margin-bottom: var(--spacing-xl);
+}
+
+.hero-buttons {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+.hero-sec-btn {
+  border-color: var(--color-white);
+  color: var(--color-white);
+}
+
+.hero-sec-btn:hover {
+  background-color: var(--color-white);
+  color: var(--color-dark);
+}
+
+/* Responsive Overrides */
+@media (max-width: 768px) {
+  .hero-section {
+    height: 70vh;
+    min-height: 480px;
+  }
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-description {
+    font-size: 0.9rem;
+    margin-bottom: var(--spacing-lg);
+  }
+  .hero-buttons {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+  .hero-buttons .btn {
+    width: 100%;
+  }
+}

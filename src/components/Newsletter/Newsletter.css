@@ -1,0 +1,109 @@
+/* Newsletter styles */
+.newsletter-section {
+  padding: var(--spacing-xxl) 0;
+  background-color: var(--bg-primary);
+  width: 100%;
+}
+
+.newsletter-container {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.newsletter-box {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: var(--spacing-xxl) var(--spacing-xl);
+  border-radius: var(--radius-xs);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: var(--shadow-sm);
+}
+
+.newsletter-mail-icon {
+  color: var(--primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.newsletter-title {
+  font-size: 2.2rem;
+  margin-bottom: var(--spacing-sm);
+}
+
+.newsletter-text {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  max-width: 520px;
+  margin-bottom: var(--spacing-xl);
+  line-height: 1.6;
+}
+
+.newsletter-form {
+  display: flex;
+  width: 100%;
+  max-width: 500px;
+  gap: var(--spacing-sm);
+}
+
+.newsletter-input {
+  flex: 1;
+  padding: 12px 18px;
+  font-family: var(--font-primary);
+  font-size: 0.95rem;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-primary);
+  color: var(--color-dark);
+  border-radius: var(--radius-xs);
+  transition: var(--transition-fast);
+  outline: none;
+}
+
+.newsletter-input:focus {
+  border-color: var(--primary);
+  background-color: var(--bg-secondary);
+}
+
+.newsletter-submit-btn {
+  white-space: nowrap;
+}
+
+/* Success block styling */
+.newsletter-success {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  color: var(--secondary);
+  font-weight: 500;
+  font-size: 0.95rem;
+}
+
+.success-badge-wrap {
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-circle);
+  background-color: var(--accent-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .newsletter-box {
+    padding: var(--spacing-xl) var(--spacing-md);
+  }
+  .newsletter-title {
+    font-size: 1.8rem;
+  }
+  .newsletter-form {
+    flex-direction: column;
+    gap: var(--spacing-sm);
+  }
+  .newsletter-submit-btn {
+    width: 100%;
+  }
+}

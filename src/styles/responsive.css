@@ -1,0 +1,212 @@
+/* Responsive Breakpoints & Utilities */
+
+/* Large Desktop (1440px) */
+@media (min-width: 1440px) {
+  .container {
+    max-width: 1400px;
+  }
+}
+
+/* Desktop (1200px) */
+@media (max-width: 1200px) {
+  .container {
+    max-width: 1100px;
+  }
+  h1 {
+    font-size: 2.5rem;
+  }
+}
+
+/* Laptop (1024px) */
+@media (max-width: 1024px) {
+  .container {
+    max-width: 960px;
+  }
+  h1 {
+    font-size: 2.2rem;
+  }
+  h2 {
+    font-size: 1.8rem;
+  }
+}
+
+/* Tablet (768px) */
+@media (max-width: 768px) {
+  .container {
+    max-width: 720px;
+    padding: 0 var(--spacing-md);
+  }
+  h1 {
+    font-size: 1.8rem;
+  }
+  h2 {
+    font-size: 1.5rem;
+  }
+  h3 {
+    font-size: 1.25rem;
+  }
+  
+  .hide-tablet {
+    display: none !important;
+  }
+}
+
+/* Mobile (480px) */
+@media (max-width: 480px) {
+  .container {
+    max-width: 100%;
+    padding: 0 var(--spacing-sm);
+  }
+  h1 {
+    font-size: 1.6rem;
+  }
+  h2 {
+    font-size: 1.35rem;
+  }
+  
+  .hide-mobile {
+    display: none !important;
+  }
+}
+
+/* Tiny Mobile (360px and below) */
+@media (max-width: 360px) {
+  html {
+    font-size: 14px; /* Scale down rem values globally */
+  }
+  
+  .container {
+    padding: 0 8px; /* Compact outer margins */
+  }
+
+  /* Logo and actions header scaling */
+  .brand-logo {
+    font-size: 1.15rem !important;
+    letter-spacing: 2px !important;
+  }
+  
+  .header-actions {
+    gap: 4px !important;
+  }
+
+  .btn-icon {
+    width: 32px !important;
+    height: 32px !important;
+  }
+
+  /* Hero Section spacing */
+  .hero-subtitle {
+    font-size: 0.7rem !important;
+    letter-spacing: 2px !important;
+  }
+
+  .hero-title {
+    font-size: 1.4rem !important;
+  }
+
+  .hero-description {
+    font-size: 0.8rem !important;
+    line-height: 1.5 !important;
+  }
+
+  /* Header/Corporate Titles */
+  .section-heading,
+  .categories-heading,
+  .collection-heading,
+  .cart-heading,
+  .checkout-sec-title,
+  .profile-heading,
+  .orders-heading,
+  .faq-heading,
+  .notfound-title {
+    font-size: 1.4rem !important;
+  }
+
+  /* Smaller buttons */
+  .btn {
+    padding: 10px 16px !important;
+    font-size: 0.75rem !important;
+    letter-spacing: 1px !important;
+  }
+
+  /* Content section card borders padding */
+  .checkout-section,
+  .contact-info-panel,
+  .contact-form-panel,
+  .profile-settings-box,
+  .profile-card,
+  .cart-summary-panel,
+  .empty-wishlist,
+  .empty-cart,
+  .empty-orders,
+  .notfound-box {
+    padding: 14px !important;
+  }
+
+  /* Cart row listings size reductions */
+  .cart-item-row {
+    padding: 12px 0 !important;
+  }
+
+  .cart-item-info {
+    gap: 8px !important;
+  }
+
+  .cart-item-img {
+    width: 65px !important;
+  }
+
+  .item-name {
+    font-size: 0.85rem !important;
+  }
+
+  .qty-picker {
+    height: 32px !important;
+    width: 85px !important;
+  }
+
+  .qty-picker button {
+    width: 28px !important;
+  }
+
+  .qty-number {
+    font-size: 0.85rem !important;
+  }
+
+  /* Product details column spacing */
+  .product-details-layout {
+    gap: var(--spacing-md) !important;
+  }
+
+  .info-title {
+    font-size: 1.4rem !important;
+  }
+
+  .info-price {
+    font-size: 1.25rem !important;
+  }
+
+  /* Boutique assurances items */
+  .boutique-assurances {
+    gap: 8px !important;
+  }
+
+  .assurance-item h6 {
+    font-size: 0.75rem !important;
+  }
+
+  .assurance-item p {
+    font-size: 0.65rem !important;
+  }
+  
+  .quickview-modal-content,
+  .sizeguide-modal-content {
+    padding: 12px !important;
+    margin: 6px !important;
+  }
+  
+  .toast-container {
+    right: 12px !important;
+    width: calc(100vw - 24px) !important;
+  }
+}

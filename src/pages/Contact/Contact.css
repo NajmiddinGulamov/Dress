@@ -1,0 +1,145 @@
+/* Contact Page CSS styling */
+.contact-page {
+  padding-top: var(--spacing-xl);
+  padding-bottom: var(--spacing-xxl);
+  text-align: left;
+}
+
+.contact-header {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.contact-heading {
+  font-size: 2.8rem;
+  margin-bottom: 0;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: var(--spacing-xl);
+}
+
+/* Info Panel styling */
+.contact-info-panel {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: 32px;
+  border-radius: var(--radius-xs);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.panel-title {
+  font-size: 1.4rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+.panel-intro {
+  font-size: 0.95rem;
+  color: var(--color-text-light);
+  line-height: 1.6;
+}
+
+.info-list-details {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.info-list-details li {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--spacing-md);
+}
+
+.info-icon {
+  color: var(--primary);
+  flex-shrink: 0;
+  margin-top: 4px;
+}
+
+.info-list-details h5 {
+  font-family: var(--font-primary);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--color-dark);
+  margin-bottom: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.info-list-details p {
+  font-size: 0.85rem;
+  color: var(--color-text-light);
+  line-height: 1.5;
+  margin-bottom: 0;
+}
+
+/* Form Panel styling */
+.contact-form-panel {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: 32px;
+  border-radius: var(--radius-xs);
+  box-shadow: var(--shadow-sm);
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-form-box {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+  margin-top: var(--spacing-md);
+}
+
+.text-area {
+  resize: vertical;
+}
+
+.contact-submit {
+  align-self: flex-start;
+  height: 46px;
+  margin-top: var(--spacing-xs);
+}
+
+/* Success Card */
+.contact-success-box {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin: auto 0;
+  padding: var(--spacing-lg) 0;
+}
+
+.success-icon-wrap {
+  width: 54px;
+  height: 54px;
+  border-radius: var(--radius-circle);
+  background-color: var(--accent-light);
+  color: var(--primary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.mt-md {
+  margin-top: var(--spacing-md);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: var(--spacing-lg);
+  }
+  .contact-submit {
+    width: 100%;
+  }
+}

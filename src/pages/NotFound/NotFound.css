@@ -1,0 +1,56 @@
+/* 404 Page CSS */
+.notfound-page {
+  padding: var(--spacing-xxl) 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 60vh;
+}
+
+.notfound-box {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: var(--spacing-xxl) var(--spacing-xl);
+  border-radius: var(--radius-xs);
+  max-width: 500px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.notfound-icon {
+  color: var(--primary);
+  margin-bottom: var(--spacing-xs);
+}
+
+.notfound-title {
+  font-size: 5rem;
+  font-weight: 300;
+  line-height: 1;
+  color: var(--primary);
+}
+
+.notfound-text {
+  font-size: 0.95rem;
+  color: var(--color-text-muted);
+  line-height: 1.6;
+  margin-bottom: var(--spacing-lg);
+}
+
+.notfound-buttons {
+  display: flex;
+  gap: var(--spacing-md);
+}
+
+@media (max-width: 480px) {
+  .notfound-buttons {
+    flex-direction: column;
+    width: 100%;
+  }
+  .notfound-buttons .btn {
+    width: 100%;
+  }
+}

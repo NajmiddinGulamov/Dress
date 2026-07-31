@@ -1,0 +1,87 @@
+/* Authentication forms styling */
+.login-page {
+  padding: var(--spacing-xxl) 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.auth-box {
+  background-color: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  padding: var(--spacing-xxl) var(--spacing-xl);
+  border-radius: var(--radius-xs);
+  max-width: 450px;
+  width: 100%;
+  text-align: center;
+  box-shadow: var(--shadow-md);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.auth-icon {
+  color: var(--primary);
+  margin-bottom: var(--spacing-md);
+}
+
+.auth-title {
+  font-size: 2.2rem;
+  margin-bottom: var(--spacing-xs);
+}
+
+.auth-subtitle {
+  font-size: 0.85rem;
+  color: var(--color-text-muted);
+  line-height: 1.5;
+  margin-bottom: var(--spacing-xl);
+}
+
+.auth-form {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-md);
+}
+
+.auth-input-wrap {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.input-ico {
+  position: absolute;
+  left: 14px;
+  color: var(--color-text-muted);
+}
+
+.auth-input {
+  padding-left: 40px !important;
+  height: 46px;
+}
+
+.auth-submit-btn {
+  width: 100%;
+  height: 46px;
+  margin-top: var(--spacing-sm);
+}
+
+.auth-footer {
+  margin-top: var(--spacing-lg);
+  font-size: 0.85rem;
+}
+
+.auth-footer a {
+  color: var(--primary);
+  font-weight: 600;
+  text-decoration: underline;
+}
+
+.demo-hint {
+  display: block;
+  font-size: 0.72rem;
+  color: var(--color-text-muted);
+  margin-top: var(--spacing-sm);
+  font-style: italic;
+}

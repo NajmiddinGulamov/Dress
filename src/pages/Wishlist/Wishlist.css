@@ -1,0 +1,47 @@
+/* Wishlist Page CSS */
+.wishlist-page {
+  padding-top: var(--spacing-xl);
+  padding-bottom: var(--spacing-xxl);
+}
+
+.wishlist-header {
+  margin-bottom: var(--spacing-xxl);
+}
+
+.wishlist-heading {
+  font-size: 2.8rem;
+  margin-bottom: 0;
+}
+
+/* Empty Wishlist styling */
+.empty-wishlist {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 40px var(--spacing-lg);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xs);
+  background-color: var(--bg-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--spacing-sm);
+  box-shadow: var(--shadow-sm);
+}
+
+.empty-wishlist-icon {
+  color: var(--color-text-muted);
+  margin-bottom: var(--spacing-sm);
+}
+
+.empty-wishlist h3 {
+  font-family: var(--font-primary);
+  font-size: 1.3rem;
+  font-weight: 700;
+}
+
+.empty-wishlist p {
+  color: var(--color-text-muted);
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin-bottom: var(--spacing-md);
+}
